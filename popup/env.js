@@ -1,3 +1,3 @@
 const env = {
-    "API_KEY": "you_api_key_here"
+    "API_KEY": "0PPekOt4LeBY6izZ3YZUkDx6ReLrz4VD"
 };
